@@ -41,14 +41,11 @@ I'm passionate about turning raw data into meaningful insights and building inte
 
 ##  Featured Projects
 
-🔹 **Sales Data Analysis**  
-Python • SQL • Power BI
+🔹 ShipSight – Maritime Vessel Tracking & Monitoring
+Python • Data Analysis • Visualization
 
-🔹 **E-Commerce Data Analysis**  
-Python • Pandas • Data Visualization
-
-🔹 **Customer Segmentation**  
-Python • SQL • Machine Learning
+🔹 EventNest – Event Management System
+JavaScript • HTML • CSS • Web Development
 
 🔹 **SkillSync AI – Resume Analyzer**  
 Python • Machine Learning • NLP
