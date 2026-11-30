@@ -65,12 +65,5 @@ Python • Machine Learning • Explainable AI
 
 ---
 
-## Connect With Me
-
-💼 **LinkedIn:** [Add your LinkedIn profile here]
-
-📧 **Email:** [Add your professional email here]
-
----
 
 ⭐ *Always learning. Always building. Always improving.*
